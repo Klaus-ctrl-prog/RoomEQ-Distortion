@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 156" role="img">
+<title>REW · THD · Sweep auswählen → Klirr vergleichen → Befunde lesen</title>
+<rect width="940" height="156" rx="12" fill="#10232c"/>
+<g font-family="Segoe UI, sans-serif">
+<rect x="18" y="16" width="286" height="124" rx="9" fill="#203944"/>
+<text x="34" y="46" fill="#7fbfae" font-size="16" font-weight="bold">01</text>
+<text x="34" y="79" fill="#d5dee3" font-size="20" font-weight="bold">Sweep auswählen</text>
+<text x="34" y="111" fill="#d5dee3" font-size="17">Lokale Messordner</text>
+<rect x="326" y="16" width="286" height="124" rx="9" fill="#203944"/>
+<text x="342" y="46" fill="#7fbfae" font-size="16" font-weight="bold">02</text>
+<text x="342" y="79" fill="#d5dee3" font-size="20" font-weight="bold">Klirr vergleichen</text>
+<text x="342" y="111" fill="#d5dee3" font-size="17">THD, H2 bis H9, Rauschen</text>
+<rect x="634" y="16" width="286" height="124" rx="9" fill="#203944"/>
+<text x="650" y="46" fill="#7fbfae" font-size="16" font-weight="bold">03</text>
+<text x="650" y="79" fill="#d5dee3" font-size="20" font-weight="bold">Befunde lesen</text>
+<text x="650" y="111" fill="#d5dee3" font-size="17">Markdown und JSON</text>
+</g></svg>
