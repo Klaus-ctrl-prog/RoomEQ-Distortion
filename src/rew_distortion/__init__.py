@@ -1,4 +1,4 @@
-"""REW-Verzerrungsanalysator (Paket ``rew_distortion``), Ausbaustufe 1.
+"""RoomEQ-Distortion (Paket ``rew_distortion``), Ausbaustufe 1.
 
 Maßgeblich ist ``docs/SPECIFICATION.md`` (Version 1.3). Stufe 1 interpretiert und reproduziert
 REW-Daten; sie belegt nicht die absolute physikalische Messgenauigkeit (§1).

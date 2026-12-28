@@ -1,0 +1,49 @@
+name: RoomEQ-Distortion feedback
+description: Installation, distortion analysis or reporting
+body:
+- type: markdown
+  attributes:
+    value: This form is public. Omit measurements, paths, names, identifiers, screenshots and files. Report security issues
+      privately. [SECURITY.md](https://github.com/Klaus-ctrl-prog/RoomEQ-Distortion/blob/main/SECURITY.md)
+- type: input
+  id: versions
+  attributes:
+    label: Which versions are you using?
+    description: RoomEQ-Distortion, operating system, Python and REW if relevant. Leave out computer names.
+  validations:
+    required: true
+- type: dropdown
+  id: stage
+  attributes:
+    label: Where did you notice it?
+    options:
+    - Download or installation
+    - Command help
+    - Local measurement folders
+    - Comparison
+    - Measurement chain check
+    - Report
+    - Something else
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: What did you try?
+    description: Describe the steps without paths, measurement names or personal data.
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: What did you expect and what happened?
+    description: Describe the result without attaching a report.
+  validations:
+    required: true
+- type: input
+  id: message
+  attributes:
+    label: Error code, if any
+    description: Only the short code. Omit logs and identifiers.
+  validations:
+    required: false

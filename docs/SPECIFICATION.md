@@ -1,4 +1,4 @@
-# Spezifikation REW-Verzerrungsanalysator – Stufe 1: THD und Harmonische über der Frequenz
+# Spezifikation RoomEQ-Distortion – Stufe 1 · THD und Harmonische über der Frequenz
 
 | | |
 |---|---|
