@@ -1,4 +1,8 @@
-# REW-Verzerrungsanalysator
+# RoomEQ-Distortion
+
+**Optionaler Klirrtest · bisher rew-distortion-analyzer**
+
+Du kannst die Klirranalyse unabhängig von den vier RoomEQ-Schritten nutzen. Dateinamen, Messordner und Befehle bleiben gleich. Lege jede neue Auswertung in einem eigenen Ausgabeordner ab. Die [Änderungen](CHANGELOG.md) betreffen die Projektbezeichnung und die Verweise.
 
 Eigenständiges Werkzeug zur Auswertung von Verzerrungsdaten (THD, Harmonische H2–H9,
 Noise, Harmonischenprofil) aus der REST-API von Room EQ Wizard (REW).
@@ -27,7 +31,7 @@ standard library only).
   `python -m rew_distortion.chain_check --near DIR --far DIR --out DIR`
 - **Live check** of measurements in a running REW: `python -m rew_distortion.live_check --uuid UUID --out DIR`
 
-Install: `python -m pip install git+https://github.com/Klaus-ctrl-prog/rew-distortion-analyzer`
+Install: `python -m pip install git+https://github.com/Klaus-ctrl-prog/RoomEQ-Distortion`
 
 Scope: only `THD vs frequency with stimulus sine sweep` measurements; no IMD, compression,
 stepped or RTA data. Tests prove correct interpretation of REW data, not absolute measurement

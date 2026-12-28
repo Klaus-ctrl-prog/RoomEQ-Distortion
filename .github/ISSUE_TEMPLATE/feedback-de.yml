@@ -1,0 +1,49 @@
+name: Rückmeldung zu RoomEQ-Distortion
+description: Installation, Klirranalyse oder Bericht
+body:
+- type: markdown
+  attributes:
+    value: Dieses Formular ist öffentlich. Bitte keine Messdaten, Dateipfade, Namen, Kennungen, Bilder oder Dateien teilen.
+      Sicherheitsprobleme bitte vertraulich melden. [SECURITY.md](https://github.com/Klaus-ctrl-prog/RoomEQ-Distortion/blob/main/SECURITY.md)
+- type: input
+  id: versions
+  attributes:
+    label: Welche Versionen nutzt du?
+    description: RoomEQ-Distortion, Betriebssystem, Python und gegebenenfalls REW. Bitte keine Rechnernamen.
+  validations:
+    required: true
+- type: dropdown
+  id: stage
+  attributes:
+    label: Wo ist dir etwas aufgefallen?
+    options:
+    - Download oder Installation
+    - Befehlsübersicht
+    - Lokale Messordner
+    - Vergleich
+    - Prüfung der Messkette
+    - Bericht
+    - Etwas anderes
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Was hast du ausprobiert?
+    description: Beschreibe den Ablauf ohne Pfade, Messnamen oder persönliche Daten.
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: Was hast du erwartet und was ist passiert?
+    description: Nenne nur die Beobachtung, keine Auswertung anhängen.
+  validations:
+    required: true
+- type: input
+  id: message
+  attributes:
+    label: Fehlercode, falls vorhanden
+    description: Nur den kurzen Code ohne Protokoll oder Kennungen.
+  validations:
+    required: false
